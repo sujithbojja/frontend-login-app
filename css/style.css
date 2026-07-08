@@ -1,0 +1,122 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+
+    background:#4e73df;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    height:100vh;
+
+}
+
+.container{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.login-box{
+
+    background:white;
+
+    width:380px;
+
+    padding:30px;
+
+    border-radius:10px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.3);
+
+}
+
+.login-box h2{
+
+    text-align:center;
+
+    margin-bottom:25px;
+
+}
+
+.input-group{
+
+    margin-bottom:15px;
+
+}
+
+.input-group label{
+
+    display:block;
+
+    margin-bottom:6px;
+
+}
+
+.input-group input{
+
+    width:100%;
+
+    padding:12px;
+
+    border:1px solid #ccc;
+
+    border-radius:5px;
+
+}
+
+button{
+
+    width:100%;
+
+    padding:12px;
+
+    background:#4e73df;
+
+    color:white;
+
+    border:none;
+
+    border-radius:5px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+}
+
+button:hover{
+
+    background:#3457c5;
+
+}
+
+#message{
+
+    text-align:center;
+
+    margin-top:15px;
+
+    color:red;
+
+}
+
+.register-link{
+
+    text-align:center;
+
+    margin-top:20px;
+
+}
